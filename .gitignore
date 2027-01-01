@@ -1,0 +1,7 @@
+produk_tokopedia.csv
+hasil_*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
